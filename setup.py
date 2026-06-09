@@ -8,7 +8,7 @@ setup(name='OpenShift Origin Index',
       url='https://github.com/openshift/oo-index/',
       install_requires=[
          'requests==2.33.0',
-         'Flask==0.10.1',
+         'Flask==3.1.3',
          'Github-Flask==0.3.4',
          'PyGithub==1.23.0',
          'Babel==1.3',
